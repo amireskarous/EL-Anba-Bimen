@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نيافة الأنبا بيمن — أسقف ملوي وأنصنا والأشمونين</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo',sans-serif;direction:rtl;color:#2C2C2A;background:#F8F6F2;line-height:1.7}
+a{color:inherit;text-decoration:none}
+
+/* NAV */
+.nav{display:flex;justify-content:space-between;align-items:center;padding:.8rem 2rem;border-bottom:0.5px solid #d0cec7;background:#fff;position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:.5rem;box-shadow:0 1px 8px rgba(0,0,0,0.05)}
+.nav-brand{display:flex;align-items:center;gap:.7rem}
+.nav-cross{color:#6B4C9A;font-size:22px}
+.nav-name{font-family:'Amiri',serif;font-size:17px;font-weight:700;color:#2C2C2A}
+.nav-sub{font-size:10px;color:#888}
+.nav-links{display:flex;gap:1.2rem;list-style:none;flex-wrap:wrap}
+.nav-links a{font-size:12px;color:#666;transition:color .2s;cursor:pointer}
+.nav-links a:hover{color:#6B4C9A}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:start;padding:3rem 2rem;border-bottom:0.5px solid #d0cec7;background:linear-gradient(135deg,#f5f0fb 0%,#ede8f8 100%)}
+.hero-badge{font-size:10px;letter-spacing:2px;color:#6B4C9A;font-weight:700;margin-bottom:.5rem;text-transform:uppercase}
+.hero-pretitle{font-family:'Amiri',serif;font-size:14px;color:#666;margin-bottom:.3rem}
+.hero-name{font-family:'Amiri',serif;font-size:42px;font-weight:700;line-height:1.2;color:#2C2C2A;margin-bottom:.4rem}
+.hero-dates{font-size:12px;color:#888;margin-bottom:.6rem}
+.death-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(107,76,154,0.1);border:0.5px solid rgba(107,76,154,0.35);border-radius:20px;padding:4px 12px;font-size:11px;color:#6B4C9A;font-weight:600;margin-bottom:.8rem}
+.hero-role{font-size:12px;color:#6B4C9A;font-weight:600;padding:.3rem .9rem;border:0.5px solid #6B4C9A;border-radius:20px;display:inline-block;margin-bottom:1.2rem}
+.hero-desc{font-size:14px;color:#555;line-height:2;max-width:540px}
+.hero-stats{display:flex;gap:2rem;margin-top:1.5rem;padding-top:1.2rem;border-top:0.5px solid #d0cec7;flex-wrap:wrap}
+.stat-n{font-family:'Amiri',serif;font-size:26px;font-weight:700;color:#6B4C9A;display:block}
+.stat-l{font-size:11px;color:#888}
+.av-wrap{display:flex;flex-direction:column;align-items:center;gap:.7rem;padding-top:.5rem}
+.av-outer{width:170px;height:170px;border-radius:50%;border:2px solid #6B4C9A;display:flex;align-items:center;justify-content:center;background:#fff}
+.av-inner{width:152px;height:152px;border-radius:50%;background:#f5f0fb;border:0.5px solid #d0cec7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem}
+.av-cross{font-size:34px;color:#6B4C9A}
+.av-ini{font-family:'Amiri',serif;font-size:13px;color:#888;text-align:center}
+.av-tag{font-size:10px;color:#6B4C9A;border:0.5px solid #6B4C9A;padding:3px 10px;border-radius:10px;font-weight:700;letter-spacing:1px}
+
+/* SECTIONS */
+.sec{padding:2.5rem 2rem;border-bottom:0.5px solid #d0cec7;background:#fff}
+.sec:nth-child(even){background:#faf8f5}
+.sec-head{display:flex;align-items:center;gap:.8rem;margin-bottom:1.5rem}
+.sec-icon{color:#6B4C9A;font-size:16px}
+.sec-title{font-family:'Amiri',serif;font-size:22px;font-weight:700;color:#2C2C2A;white-space:nowrap}
+.sec-line{flex:1;height:0.5px;background:#d0cec7}
+
+/* BIO CARDS */
+.bio-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+@media(max-width:600px){.bio-grid{grid-template-columns:1fr}.hero{grid-template-columns:1fr}}
+.bio-card{background:#fff;border:0.5px solid #d0cec7;border-radius:12px;padding:1.3rem;box-shadow:0 2px 8px rgba(0,0,0,0.04)}
+.bio-card-title{font-size:11px;font-weight:700;color:#6B4C9A;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:.9rem;border-bottom:0.5px solid #e8e4f0;padding-bottom:.6rem}
+.bio-row{display:flex;gap:.8rem;margin-bottom:.7rem;align-items:baseline}
+.bio-label{font-size:12px;color:#999;min-width:95px;flex-shrink:0}
+.bio-val{font-size:13px;color:#2C2C2A;font-weight:600;line-height:1.6}
+
+/* QUOTE */
+.quote-box{border-right:4px solid #6B4C9A;border-radius:0 10px 10px 0;padding:1.2rem 1.5rem;background:#f5f0fb;margin-bottom:1.2rem}
+.quote-text{font-family:'Amiri',serif;font-size:18px;color:#2C2C2A;line-height:2;margin-bottom:.5rem}
+.quote-src{font-size:11px;color:#6B4C9A;font-weight:700}
+
+/* BOOKS */
+.books-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:1rem}
+.book-card{border:0.5px solid #d0cec7;border-radius:12px;overflow:hidden;background:#fff;transition:border-color .2s,transform .2s,box-shadow .2s;cursor:pointer}
+.book-card:hover{border-color:#6B4C9A;transform:translateY(-3px);box-shadow:0 6px 20px rgba(107,76,154,0.15)}
+.book-cov{height:115px;background:#f5f0fb;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;border-bottom:0.5px solid #e8e4f0}
+.book-icon{font-size:30px}
+.book-cat{position:absolute;top:7px;right:7px;background:#6B4C9A;color:#fff;font-size:9px;font-weight:700;padding:2px 7px;border-radius:8px}
+.book-body{padding:11px}
+.book-t{font-size:12px;font-weight:700;color:#2C2C2A;margin-bottom:3px;line-height:1.4}
+.book-d{font-size:11px;color:#888;line-height:1.5;margin-top:4px}
+.book-dl{display:inline-flex;align-items:center;gap:3px;margin-top:8px;font-size:10px;font-weight:700;color:#6B4C9A;border:0.5px solid #6B4C9A;padding:3px 9px;border-radius:4px;transition:background .2s}
+.book-dl:hover{background:rgba(107,76,154,0.1)}
+
+/* VOLUMES */
+.vols-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.8rem}
+.vol-card{background:#fff;border:0.5px solid #d0cec7;border-radius:8px;padding:.9rem;display:flex;align-items:center;gap:.9rem;transition:border-color .2s}
+.vol-card:hover{border-color:#6B4C9A}
+.vol-num{font-family:'Amiri',serif;font-size:24px;font-weight:700;color:#6B4C9A;min-width:38px;text-align:center}
+.vol-title{font-size:12px;font-weight:600;color:#2C2C2A;line-height:1.5}
+
+/* TIMELINE */
+.tl{padding-right:1.8rem;position:relative}
+.tl::before{content:'';position:absolute;right:7px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,transparent,#6B4C9A 10%,#6B4C9A 90%,transparent)}
+.tl-item{position:relative;margin-bottom:1.6rem;padding-bottom:.5rem}
+.tl-dot{position:absolute;right:-1.8rem;top:5px;width:12px;height:12px;border-radius:50%;background:#6B4C9A;border:3px solid #fff;box-shadow:0 0 0 2px #6B4C9A}
+.tl-yr{font-size:11px;color:#6B4C9A;font-weight:700;margin-bottom:3px;letter-spacing:.5px}
+.tl-t{font-size:14px;font-weight:700;color:#2C2C2A;margin-bottom:4px}
+.tl-d{font-size:13px;color:#666;line-height:1.8}
+
+/* VIDEOS */
+.vids-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.vid-card{border:0.5px solid #d0cec7;border-radius:12px;overflow:hidden;background:#fff;transition:border-color .2s,box-shadow .2s}
+.vid-card:hover{border-color:#6B4C9A;box-shadow:0 4px 16px rgba(107,76,154,0.12)}
+.vid-thumb{height:120px;background:#f5f0fb;display:flex;align-items:center;justify-content:center;border-bottom:0.5px solid #e8e4f0}
+.play{width:46px;height:46px;border-radius:50%;border:2px solid #6B4C9A;display:flex;align-items:center;justify-content:center;color:#6B4C9A;font-size:16px;padding-left:4px;transition:background .2s,color .2s}
+.vid-card:hover .play{background:#6B4C9A;color:#fff}
+.vid-body{padding:12px}
+.vid-t{font-size:13px;font-weight:600;color:#2C2C2A;line-height:1.5;margin-bottom:5px}
+.vid-meta{font-size:11px;color:#999;margin-bottom:8px}
+.vid-link{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:#6B4C9A;border:0.5px solid #6B4C9A;padding:4px 11px;border-radius:5px;transition:background .2s}
+.vid-link:hover{background:rgba(107,76,154,0.1)}
+.yt{color:#FF0000;font-size:12px}
+
+/* REFERENCES */
+.ref-box{background:#f5f0fb;border:0.5px solid #d0cec7;border-radius:12px;padding:1.3rem}
+.ref-title{font-size:11px;font-weight:700;color:#6B4C9A;margin-bottom:.9rem;letter-spacing:1.5px;text-transform:uppercase}
+.ref-list{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.ref-list a{font-size:13px;color:#555;display:flex;align-items:center;gap:.5rem;transition:color .2s;padding:.4rem .6rem;border-radius:6px}
+.ref-list a:hover{color:#6B4C9A;background:rgba(107,76,154,0.07)}
+
+/* FOOTER */
+footer{padding:2rem;text-align:center;font-size:12px;color:#999;border-top:0.5px solid #d0cec7;background:#fff}
+footer strong{color:#6B4C9A}
+footer p{margin-bottom:.3rem}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-cross">✝</span>
+    <div>
+      <div class="nav-name">الأنبا بيمن أسقف ملوي</div>
+      <div class="nav-sub">مثلث الرحمات المتنيح ١٩٣٠ – ١٩٨٦</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#bio">السيرة</a></li>
+    <li><a href="#books">الكتب</a></li>
+    <li><a href="#encyclopedia">الموسوعة</a></li>
+    <li><a href="#timeline">المسيرة</a></li>
+    <li><a href="#videos">العظات</a></li>
+    <li><a href="#refs">المراجع</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <div class="hero-badge">✝ الكنيسة القبطية الأرثوذكسية — إيبارشية ملوي</div>
+    <div class="hero-pretitle">نيافة الحبر الجليل مثلث الرحمات المتنيح</div>
+    <h1 class="hero-name">الأنبا بيمن</h1>
+    <div class="hero-dates">كمال حبيب أنطونيوس · ٢٢ يونيو ١٩٣٠ — ١٩ مايو ١٩٨٦</div>
+    <div class="death-badge">✝ انتقل إلى رحمة الرب</div><br>
+    <span class="hero-role">أول أسقف لإيبارشية ملوي وأنصنا والأشمونين في العصر الحديث</span>
+    <p class="hero-desc">رائد خدمة التربية الكنسية، عالم لاهوتي وتربوي بارز، جمع بين عمق الرهبنة وانفتاح العقل الأكاديمي. أسّس إيبارشيته من الصفر وترك إرثاً روحياً وفكرياً لا يُنسى في ١٣ مجلداً من الأعمال الكاملة.</p>
+    <div class="hero-stats">
+      <div><span class="stat-n">١٣</span><span class="stat-l">مجلداً في الأعمال الكاملة</span></div>
+      <div><span class="stat-n">١٠</span><span class="stat-l">سنوات رعاية أسقفية</span></div>
+      <div><span class="stat-n">٥٦</span><span class="stat-l">عاماً عمره عند النياحة</span></div>
+    </div>
+  </div>
+  <div class="av-wrap">
+    <div class="av-outer">
+      <div class="av-inner">
+        <span class="av-cross">✝</span>
+        <span class="av-ini">الأنبا<br>بيمن</span>
+      </div>
+    </div>
+    <span class="av-tag">BISHOP · ١٩٧٦</span>
+  </div>
+</section>
+
+<!-- BIO -->
+<section class="sec" id="bio">
+  <div class="sec-head"><span class="sec-icon">✦</span><h2 class="sec-title">السيرة الذاتية</h2><div class="sec-line"></div></div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <div class="bio-card-title">المعلومات الشخصية</div>
+      <div class="bio-row"><span class="bio-label">الاسم بالميلاد</span><span class="bio-val">كمال حبيب أنطونيوس</span></div>
+      <div class="bio-row"><span class="bio-label">تاريخ الميلاد</span><span class="bio-val">٢٢ يونيو ١٩٣٠</span></div>
+      <div class="bio-row"><span class="bio-label">مكان الميلاد</span><span class="bio-val">حي القللي، القاهرة</span></div>
+      <div class="bio-row"><span class="bio-label">تاريخ النياحة</span><span class="bio-val">١٩ مايو ١٩٨٦</span></div>
+      <div class="bio-row"><span class="bio-label">الكنيسة</span><span class="bio-val">الكنيسة القبطية الأرثوذكسية</span></div>
+      <div class="bio-row"><span class="bio-label">الإيبارشية</span><span class="bio-val">ملوي وأنصنا والأشمونين</span></div>
+      <div class="bio-row"><span class="bio-label">الدير</span><span class="bio-val">دير الأنبا بيشوي — وادي النطرون</span></div>
+    </div>
+    <div class="bio-card">
+      <div class="bio-card-title">المؤهلات العلمية</div>
+      <div class="bio-row"><span class="bio-label">١٩٥٠</span><span class="bio-val">ليسانس آداب — قسم التاريخ</span></div>
+      <div class="bio-row"><span class="bio-label">١٩٥١</span><span class="bio-val">دبلوم معهد التربية العالي</span></div>
+      <div class="bio-row"><span class="bio-label">١٩٥٩</span><span class="bio-val">ماجستير التربية بمرتبة الشرف</span></div>
+      <div class="bio-row"><span class="bio-label">١٩٦٣</span><span class="bio-val">بكالوريوس الإكليريكية</span></div>
+      <div class="bio-row"><span class="bio-label">برنستون</span><span class="bio-val">ماجستير علوم لاهوتية — جامعة برنستون، أمريكا</span></div>
+      <div class="bio-row"><span class="bio-label">الخبرة</span><span class="bio-val">مدرس أول بالنقراشي النموذجية حتى ١٩٦٨</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="sec" style="padding-top:1.8rem;padding-bottom:1.8rem">
+  <div class="quote-box">
+    <div class="quote-text">« مأساة الإنسان الجسدي أنه فقد الوحدة مع الله فعاش في السطحية، وفقد الوحدة مع نفسه فعاش في القلق، وفقد الوحدة والحب مع الآخرين فعاش في الاندفاع والعنف »</div>
+    <div class="quote-src">— نيافة الأنبا بيمن · مجلة الكرازة ١٩٧٥</div>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section class="sec" id="books">
+  <div class="sec-head"><span class="sec-icon">📚</span><h2 class="sec-title">الكتب والمؤلفات</h2><div class="sec-line"></div></div>
+  <p style="font-size:12px;color:#888;margin-bottom:1.3rem">مؤلفاته في مجالات التربية والشباب ومناهج الخدمة والحياة العائلية وعلم النفس</p>
+  <div class="books-grid">
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">📖</span><span class="book-cat">لاهوت</span></div>
+      <div class="book-body">
+        <div class="book-t">سر الحب</div>
+        <div class="book-d">في معنى المحبة المسيحية الحقيقية</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">✝</span><span class="book-cat">عقيدة</span></div>
+      <div class="book-body">
+        <div class="book-t">ألقاب المسيح ووظائفه</div>
+        <div class="book-d">دراسة في أسماء السيد المسيح ومعانيها</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">🕊️</span><span class="book-cat">تربية</span></div>
+      <div class="book-body">
+        <div class="book-t">التربية المسيحية</div>
+        <div class="book-d">مع الدكتور سليمان نسيم — مرجع أساسي في التربية الكنسية</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">🌟</span><span class="book-cat">أعياد</span></div>
+      <div class="book-body">
+        <div class="book-t">دراسات وتأملات في الأعياد الكبرى</div>
+        <div class="book-d">الجزء الأول — تأملات روحية في المناسبات الكنسية</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">⛪</span><span class="book-cat">كهنوت</span></div>
+      <div class="book-body">
+        <div class="book-t">الكاهن القبطي</div>
+        <div class="book-d">دراسة شاملة في روحانية وخدمة الكاهن</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">💗</span><span class="book-cat">روحانيات</span></div>
+      <div class="book-body">
+        <div class="book-t">أعظمهن المحبة</div>
+        <div class="book-d">تأمل في الفضائل الثلاث: الإيمان والرجاء والمحبة</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">📜</span><span class="book-cat">روحانيات</span></div>
+      <div class="book-body">
+        <div class="book-t">مقالتان في الروحانية الأرثوذكسية</div>
+        <div class="book-d">دراسة في أصول الحياة الروحية الأرثوذكسية</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">🏛️</span><span class="book-cat">عقيدة</span></div>
+      <div class="book-body">
+        <div class="book-t">علامات الكنيسة</div>
+        <div class="book-d">في طبيعة الكنيسة وخصائصها اللاهوتية</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">👨‍👩‍👧</span><span class="book-cat">أسرة</span></div>
+      <div class="book-body">
+        <div class="book-t">الحياة الاجتماعية من منظور أرثوذكسي</div>
+        <div class="book-d">الأسرة والمجتمع في ضوء التعليم الأرثوذكسي</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">🌿</span><span class="book-cat">لاهوت</span></div>
+      <div class="book-body">
+        <div class="book-t">المسيحية والجسد</div>
+        <div class="book-d">رؤية المسيحية الأرثوذكسية للجسد الإنساني</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">🔥</span><span class="book-cat">روحانيات</span></div>
+      <div class="book-body">
+        <div class="book-t">الغيرة المقدسة</div>
+        <div class="book-d">في الغيرة الروحية الصادقة وثمارها في حياة المؤمن</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">🏡</span><span class="book-cat">خدمة</span></div>
+      <div class="book-body">
+        <div class="book-t">الخدمة في القرية</div>
+        <div class="book-d">تجربة رائدة في الدياكونية الريفية والتنمية</div>
+        <a class="book-dl" href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">🙏</span><span class="book-cat">روحانيات</span></div>
+      <div class="book-body">
+        <div class="book-t">كيف أبدأ؟</div>
+        <div class="book-d">دليل عملي للبداية في الحياة الروحية</div>
+        <a class="book-dl" href="https://coptic-treasures.com/book/%D9%83%D9%8A%D9%81-%D8%A3%D8%A8%D8%AF%D8%A3-%D8%9F-%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7-%D8%A8%D9%8A%D9%85%D9%86-%D8%A3%D8%B3%D9%82%D9%81-%D9%85%D9%84%D9%88%D9%8A/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+    <div class="book-card">
+      <div class="book-cov"><span class="book-icon">⚡</span><span class="book-cat">شباب</span></div>
+      <div class="book-body">
+        <div class="book-t">حياة العفاف</div>
+        <div class="book-d">دراسة في قيمة العفة وعلاقتها بالوسط الاجتماعي</div>
+        <a class="book-dl" href="https://coptic-treasures.com/book/%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7-%D8%A8%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF-9-%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D8%B9%D9%81%D8%A7/" target="_blank">⬇ تحميل</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENCYCLOPEDIA -->
+<section class="sec" id="encyclopedia">
+  <div class="sec-head"><span class="sec-icon">📗</span><h2 class="sec-title">الموسوعة الكاملة — ١٣ مجلداً</h2><div class="sec-line"></div></div>
+  <p style="font-size:12px;color:#888;margin-bottom:1.2rem">أعيد طبعها بالكامل بأمر من نيافة الأنبا ديمتريوس وفاءً لإرث الأنبا بيمن بمناسبة اليوبيل الفضي لتأسيس الإيبارشية</p>
+  <div class="vols-grid">
+    <div class="vol-card"><div class="vol-num">١</div><div class="vol-title">حياة الأنبا بيمن — من التعب إلى المجد</div></div>
+    <div class="vol-card"><div class="vol-num">٢</div><div class="vol-title">الأصوام والأعياد — الجزء الأول</div></div>
+    <div class="vol-card"><div class="vol-num">٣</div><div class="vol-title">الأصوام والأعياد — الجزء الثاني</div></div>
+    <div class="vol-card"><div class="vol-num">٤</div><div class="vol-title">دراسات وتأملات في الكتاب المقدس</div></div>
+    <div class="vol-card"><div class="vol-num">٥</div><div class="vol-title">التربية المسيحية — الجزء الأول</div></div>
+    <div class="vol-card"><div class="vol-num">٦</div><div class="vol-title">التربية المسيحية — الجزء الثاني</div></div>
+    <div class="vol-card"><div class="vol-num">٧</div><div class="vol-title">الكاهن القبطي والخدمة الرعوية</div></div>
+    <div class="vol-card"><div class="vol-num">٨</div><div class="vol-title">التربية المسيحية — الجزء الثالث</div></div>
+    <div class="vol-card"><div class="vol-num">٩</div><div class="vol-title">حياة العفاف</div></div>
+    <div class="vol-card"><div class="vol-num">١٠</div><div class="vol-title">وسائط النعمة وموضوعات روحية أخرى</div></div>
+    <div class="vol-card"><div class="vol-num">١١</div><div class="vol-title">الحياة الاجتماعية والأسرية</div></div>
+    <div class="vol-card"><div class="vol-num">١٢</div><div class="vol-title">الخدمة في القرية والدياكونية</div></div>
+    <div class="vol-card"><div class="vol-num">١٣</div><div class="vol-title">مقالات ودراسات متنوعة</div></div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="sec" id="timeline">
+  <div class="sec-head"><span class="sec-icon">✝</span><h2 class="sec-title">محطات المسيرة</h2><div class="sec-line"></div></div>
+  <div class="tl">
+    <div class="tl-item"><span class="tl-dot"></span>
+      <div class="tl-yr">١٩٣٠</div>
+      <div class="tl-t">الميلاد في القاهرة</div>
+      <div class="tl-d">وُلد كمال حبيب أنطونيوس في ٢٢ يونيو بحي القللي بالقاهرة. تلقى تعليمه الأول في مدرسة القديس أنطونيوس الكاثوليكية، حيث لاحظ التديّن الظاهري دون عمق، وكان هذا دافعاً لحربه الشديدة على التدين الشكلي طوال حياته.</div>
+    </div>
+    <div class="tl-item"><span class="tl-dot"></span>
+      <div class="tl-yr">١٩٥٠ – ١٩٦٨</div>
+      <div class="tl-t">مرحلة التعليم والخدمة الكنسية</div>
+      <div class="tl-d">حصل على ليسانس الآداب، ثم ماجستير التربية بمرتبة الشرف، ثم بكالوريوس الإكليريكية. خدم بمدارس الأحد بشبرا وصار أميناً عاماً لها بكنيسة مارمينا. عمل مدرساً أول بالنقراشي النموذجية حتى عام ١٩٦٨.</div>
+    </div>
+    <div class="tl-item"><span class="tl-dot"></span>
+      <div class="tl-yr">برنستون</div>
+      <div class="tl-t">الماجستير من جامعة برنستون الأمريكية</div>
+      <div class="tl-d">حصل على ماجستير في العلوم اللاهوتية من جامعة برنستون بالولايات المتحدة، مما أضاف بُعداً أكاديمياً دولياً لفكره اللاهوتي والتربوي.</div>
+    </div>
+    <div class="tl-item"><span class="tl-dot"></span>
+      <div class="tl-yr">الرهبنة</div>
+      <div class="tl-t">الترهب بدير الأنبا بيشوي — وادي النطرون</div>
+      <div class="tl-d">ترهّب بدير الأنبا بيشوي بوادي النطرون، وكان عضواً في بيت التكريس بحلوان، مما جعله نموذجاً للتكريس البتولي في جيله.</div>
+    </div>
+    <div class="tl-item"><span class="tl-dot"></span>
+      <div class="tl-yr">٢٢ يونيو ١٩٧٥</div>
+      <div class="tl-t">الرسامة أسقفاً عاماً بيد البابا شنودة الثالث</div>
+      <div class="tl-d">رسمه قداسة البابا شنودة الثالث أسقفاً عاماً في يوم ميلاده نفسه، وعيّنه عميداً لمعهد الرعاية والتربية بالقاهرة.</div>
+    </div>
+    <div class="tl-item"><span class="tl-dot"></span>
+      <div class="tl-yr">١٩ يونيو ١٩٧٦</div>
+      <div class="tl-t">التجليس أسقفاً لإيبارشية ملوي</div>
+      <div class="tl-d">بطلبه الشخصي، تجلّس أسقفاً لإيبارشية ملوي وأنصنا والأشمونين، ليصبح أول أسقف لها في العصر الحديث بعد تقسيم إيبارشية المنيا إثر نياحة المطران الأنبا ساويرس.</div>
+    </div>
+    <div class="tl-item"><span class="tl-dot"></span>
+      <div class="tl-yr">١٩٧٦ – ١٩٨١</div>
+      <div class="tl-t">نهضة شاملة في الإيبارشية</div>
+      <div class="tl-d">أسّس بيتاً للمكرسات (١٩٧٩)، ورسم ثلاثة شمامسة مكرسين لخدمة الشباب في الريف. أنشأ مركزاً للوسائل التعليمية يضم مكتبة صوتية وآلاف الكتب. أسّس مكاتب تنمية ريفية تشمل فصول محو الأمية وعيادة طبية ودار حضانة وجمعية استهلاكية. أنشأ للمطرانية مطبعتها الخاصة.</div>
+    </div>
+    <div class="tl-item"><span class="tl-dot"></span>
+      <div class="tl-yr">سبتمبر ١٩٨١</div>
+      <div class="tl-t">الاعتقال في سجن المرج</div>
+      <div class="tl-d">كان من ضمن الأساقفة الذين اعتُقلوا بموجب قرارات الرئيس أنور السادات. ساءت صحته في السجن، وسافر إلى لندن للعلاج عام ١٩٨٢ بعد الإفراج عنه.</div>
+    </div>
+    <div class="tl-item"><span class="tl-dot"></span>
+      <div class="tl-yr">١٩ مايو ١٩٨٦</div>
+      <div class="tl-t">الانتقال إلى رحمة الرب ✝</div>
+      <div class="tl-d">انتقل إلى رحمة الرب عن عمر ٥٦ عاماً. يرقد جسده في مزار تحتفل به الإيبارشية سنوياً. خلفه على الكرسي نيافة الأنبا ديمتريوس الذي أعاد طبع أعماله الكاملة في ١٣ مجلداً وفاءً لإرثه.</div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="sec" id="videos">
+  <div class="sec-head"><span class="sec-icon">▶</span><h2 class="sec-title">العظات والتسجيلات</h2><div class="sec-line"></div></div>
+  <p style="font-size:12px;color:#888;margin-bottom:1.2rem">من القناة الرسمية على يوتيوب · <a style="color:#6B4C9A;font-weight:700" href="https://youtube.com/@anbabeimantapes" target="_blank">@anbabeimantapes</a></p>
+  <div class="vids-grid">
+    <div class="vid-card">
+      <div class="vid-thumb"><div class="play">▶</div></div>
+      <div class="vid-body">
+        <div class="vid-t">عظات الأنبا بيمن المتنيح — القناة الرسمية</div>
+        <div class="vid-meta">تسجيلات نادرة ومحفوظة</div>
+        <a class="vid-link" href="https://youtube.com/@anbabeimantapes" target="_blank"><span class="yt">▶</span> القناة كاملة</a>
+      </div>
+    </div>
+    <div class="vid-card">
+      <div class="vid-thumb"><div class="play">▶</div></div>
+      <div class="vid-body">
+        <div class="vid-t">كلمة البابا شنودة في تنصيب الأنبا بيمن</div>
+        <div class="vid-meta">تسجيل تاريخي نادر · ١٩٧٦</div>
+        <a class="vid-link" href="https://www.youtube.com/watch?v=Pgd4WBgqEv0" target="_blank"><span class="yt">▶</span> مشاهدة</a>
+      </div>
+    </div>
+    <div class="vid-card">
+      <div class="vid-thumb"><div class="play">▶</div></div>
+      <div class="vid-body">
+        <div class="vid-t">أرشيف العظات المسموعة الكامل</div>
+        <div class="vid-meta">موقع كوبتيك فيديوز</div>
+        <a class="vid-link" href="https://copticvideos.org/index.php/sermons/hgb-late-beemen/hgb-late-beemen/" target="_blank"><span class="yt">▶</span> الأرشيف</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section class="sec" id="refs">
+  <div class="sec-head"><span class="sec-icon">🔗</span><h2 class="sec-title">المراجع والمصادر</h2><div class="sec-line"></div></div>
+  <div class="ref-box">
+    <div class="ref-title">مصادر موثوقة</div>
+    <ul class="ref-list">
+      <li><a href="https://st-takla.org/Saints/bishops/baa/bimen-mallawy.html" target="_blank">✦ موقع الأنبا تكلاهيمانوت — السيرة الكاملة</a></li>
+      <li><a href="https://coptic-treasures.com/person/bishop-bimen-mallawy/" target="_blank">✦ مشروع الكنوز القبطية — كل المؤلفات</a></li>
+      <li><a href="https://coptic-treasures.com/article/%D8%A7%D9%84%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D9%81%D9%83%D8%B1-%D8%A7%D9%84%D9%85%D8%AA%D9%86%D9%8A%D8%AD-%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7-%D8%A8/" target="_blank">✦ البعد الإنساني في فكره — الأستاذ ماجد كامل</a></li>
+      <li><a href="https://coptic-treasures.com/article/%D8%B0%D9%83%D8%B1%D9%89-%D9%86%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A3%D9%86%D8%A8%D8%A7-%D8%A8%D9%8A%D9%85%D9%86-%D8%A3%D8%B3%D9%82%D9%81-%D9%85%D9%84%D9%88%D9%8A-%D8%A7%D9%84%D9%82%D9%85%D8%B5-%D8%A3/" target="_blank">✦ ذكرى نياحته — القمص أثناسيوس فهمي جورج</a></li>
+      <li><a href="https://copticvideos.org/index.php/sermons/hgb-late-beemen/hgb-late-beemen/" target="_blank">✦ أرشيف العظات المسموعة — كوبتيك فيديوز</a></li>
+      <li><a href="https://youtube.com/@anbabeimantapes" target="_blank">✦ القناة الرسمية على يوتيوب @anbabeimantapes</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>✝ إحياء ذكرى <strong>نيافة الحبر الجليل مثلث الرحمات الأنبا بيمن</strong></p>
+  <p>أسقف ملوي وأنصنا والأشمونين · ١٩٣٠ — ١٩٨٦</p>
+  <p style="margin-top:.5rem"><a style="color:#6B4C9A;font-weight:600" href="https://youtube.com/@anbabeimantapes" target="_blank">@anbabeimantapes</a></p>
+</footer>
+
+</body>
+</html>
